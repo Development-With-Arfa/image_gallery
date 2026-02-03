@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <header class="gallery-header">
+        <h1>Image Gallery</h1>
+        <div class="filter-controls">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="nature">Nature</button>
+            <button class="filter-btn" data-category="city">City</button>
+            <button class="filter-btn" data-category="portrait">Portrait</button>
+            <button class="filter-btn" data-category="abstract">Abstract</button>
+        </div>
+    </header>
+
+    <main class="gallery-container">
+        <div class="image-grid">
+            <!-- Nature Images -->
+            <div class="image-card" data-category="nature">
+                <img src="images/thumbnails/nature1.jpg" alt="Mountain Landscape" data-full="images/originals/nature1.jpg">
+                <div class="image-overlay">
+                    <div class="filter-icons">
+                        <span class="filter-icon original-filter" data-filter="original" title="Original">⚪</span>
+                        <span class="filter-icon blur-filter" data-filter="blur" title="Blur">🌫️</span>
+                        <span class="filter-icon warm-filter" data-filter="warm-tone" title="Warm">🌡️</span>
+                    </div>
+                    <span class="category-tag">Nature</span>
+                </div>
+            </div>
+            <div class="image-card" data-category="nature">
+                <img src="images/thumbnails/nature2.jpg" alt="Forest Path" data-full="images/originals/nature2.jpg">
+                <div class="image-overlay">
+                    <div class="filter-icons">
+                        <span class="filter-icon original-filter" data-filter="original" title="Original">⚪</span>
+                        <span class="filter-icon blur-filter" data-filter="blur" title="Blur">🌫️</span>
+                        <span class="filter-icon warm-filter" data-filter="warm-tone" title="Warm">🌡️</span>
+                    </div>
+                    <span class="category-tag">Nature</span>
+                </div>
+            </div>
+            <div class="image-card" data-category="nature">
+                <img src="images/thumbnails/nature3.jpg" alt="Ocean Sunset" data-full="images/originals/nature3.jpg">
+                <div class="image-overlay">
+                    <div class="filter-icons">
+                        <span class="filter-icon original-filter" data-filter="original" title="Original">⚪</span>
+                        <span class="filter-icon blur-filter" data-filter="blur" title="Blur">🌫️</span>
+                        <span class="filter-icon warm-filter" data-filter="warm-tone" title="Warm">🌡️</span>
+                    </div>
+                    <span class="category-tag">Nature</span>
+                </div>
+            </div>
+
+            <!-- City Images -->
+            <div class="image-card" data-category="city">
+                <img src="images/thumbnails/city1.jpg" alt="City Skyline" data-full="images/originals/city1.jpg">
+                <div class="image-overlay">
+                    <div class="filter-icons">
+                        <span class="filter-icon original-filter" data-filter="original" title="Original">⚪</span>
+                        <span class="filter-icon blur-filter" data-filter="blur" title="Blur">🌫️</span>
+                        <span class="filter-icon warm-filter" data-filter="warm-tone" title="Warm">🌡️</span>
+                    </div>
+                    <span class="category-tag">City</span>
+                </div>
+            </div>
+            <div class="image-card" data-category="city">
+                <img src="images/thumbnails/city2.jpg" alt="Urban Architecture" data-full="images/originals/city2.jpg">
+                <div class="image-overlay">
+                    <div class="filter-icons">
+                        <span class="filter-icon original-filter" data-filter="original" title="Original">⚪</span>
+                        <span class="filter-icon blur-filter" data-filter="blur" title="Blur">🌫️</span>
+                        <span class="filter-icon warm-filter" data-filter="warm-tone" title="Warm">🌡️</span>
+                    </div>
+                    <span class="category-tag">City</span>
+                </div>
+            </div>
+            <div class="image-card" data-category="city">
+                <img src="images/thumbnails/city3.jpg" alt="Street Scene" data-full="images/originals/city3.jpg">
+                <div class="image-overlay">
+                    <div class="filter-icons">
+                        <span class="filter-icon original-filter" data-filter="original" title="Original">⚪</span>
+                        <span class="filter-icon blur-filter" data-filter="blur" title="Blur">🌫️</span>
+                        <span class="filter-icon warm-filter" data-filter="warm-tone" title="Warm">🌡️</span>
+                    </div>
+                    <span class="category-tag">City</span>
+                </div>
+            </div>
+
+            <!-- Portrait Images -->
+            <div class="image-card" data-category="portrait">
+                <img src="images/thumbnails/portrait1.jpg" alt="Portrait Photography" data-full="images/originals/portrait1.jpg">
+                <div class="image-overlay">
+                    <div class="filter-icons">
+                        <span class="filter-icon original-filter" data-filter="original" title="Original">⚪</span>
+                        <span class="filter-icon blur-filter" data-filter="blur" title="Blur">🌫️</span>
+                        <span class="filter-icon warm-filter" data-filter="warm-tone" title="Warm">🌡️</span>
+                    </div>
+                    <span class="category-tag">Portrait</span>
+                </div>
+            </div>
+            <div class="image-card" data-category="portrait">
+                <img src="images/thumbnails/portrait2.jpg" alt="Close-up Portrait" data-full="images/originals/portrait2.jpg">
+                <div class="image-overlay">
+                    <div class="filter-icons">
+                        <span class="filter-icon original-filter" data-filter="original" title="Original">⚪</span>
+                        <span class="filter-icon blur-filter" data-filter="blur" title="Blur">🌫️</span>
+                        <span class="filter-icon warm-filter" data-filter="warm-tone" title="Warm">🌡️</span>
+                    </div>
+                    <span class="category-tag">Portrait</span>
+                </div>
+            </div>
+
+            <!-- Abstract Images -->
+            <div class="image-card" data-category="abstract">
+                <img src="images/thumbnails/abstract1.jpg" alt="Abstract Art" data-full="images/originals/abstract1.jpg">
+                <div class="image-overlay">
+                    <div class="filter-icons">
+                        <span class="filter-icon original-filter" data-filter="original" title="Original">⚪</span>
+                        <span class="filter-icon blur-filter" data-filter="blur" title="Blur">🌫️</span>
+                        <span class="filter-icon warm-filter" data-filter="warm-tone" title="Warm">🌡️</span>
+                    </div>
+                    <span class="category-tag">Abstract</span>
+                </div>
+            </div>
+            <div class="image-card" data-category="abstract">
+                <img src="images/thumbnails/abstract2.jpg" alt="Geometric Patterns" data-full="images/originals/abstract2.jpg">
+                <div class="image-overlay">
+                    <div class="filter-icons">
+                        <span class="filter-icon original-filter" data-filter="original" title="Original">⚪</span>
+                        <span class="filter-icon blur-filter" data-filter="blur" title="Blur">🌫️</span>
+                        <span class="filter-icon warm-filter" data-filter="warm-tone" title="Warm">🌡️</span>
+                    </div>
+                    <span class="category-tag">Abstract</span>
+                </div>
+            </div>
+            <div class="image-card" data-category="abstract">
+                <img src="images/thumbnails/abstract3.jpg" alt="Colorful Design" data-full="images/originals/abstract3.jpg">
+                <div class="image-overlay">
+                    <div class="filter-icons">
+                        <span class="filter-icon original-filter" data-filter="original" title="Original">⚪</span>
+                        <span class="filter-icon blur-filter" data-filter="blur" title="Blur">🌫️</span>
+                        <span class="filter-icon warm-filter" data-filter="warm-tone" title="Warm">🌡️</span>
+                    </div>
+                    <span class="category-tag">Abstract</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox hidden">
+        <div class="lightbox-content">
+            <button class="nav-btn prev-btn">‹</button>
+            <img id="lightbox-img" src="" alt="">
+            <button class="nav-btn next-btn">›</button>
+            <button class="close-btn">&times;</button>
+            <div class="image-info">
+                <span id="current-index"></span>
+                <span id="total-count"></span>
+            </div>
+            <div class="lightbox-filters">
+                <button class="filter-btn active" data-filter="original">Original</button>
+                <button class="filter-btn" data-filter="blur">Blur</button>
+                <button class="filter-btn" data-filter="warm-tone">Warm</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/gallery.js"></script>
+    <script src="js/lightbox.js"></script>
+</body>
+</html>
